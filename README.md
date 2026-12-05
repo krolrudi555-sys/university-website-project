@@ -24,21 +24,27 @@ A multi-page responsive website developed as a university assignment (Multimedia
 
 ## Project Structure
 
-```text
-├── css/               # Stylesheets
-├── js/                # JavaScript files
-├── images/            # Image assets
-├── fonts/             # Custom fonts
-├── vendor/            # External libraries (Bootstrap, jQuery, etc.)
-├── index.html         # Home page
-├── about.html         # About company page
-├── blog.html          # News blog page
-├── portfolio.html     # Product gallery page
-├── contact.html       # Contact page
-├── registrneed.html   # Registration / Login page
-└── ... (other news pages)
+*   `css/` — Stylesheets
+*   `js/` — JavaScript files
+*   `images/` — Image assets
+*   `fonts/` — Custom fonts
+*   `vendor/` — External libraries (Bootstrap, jQuery, etc.)
+*   `index.html` — Home page
+*   `about.html` — About company page
+*   `blog.html` — News blog page
+*   `portfolio.html` — Product gallery page
+*   `contact.html` — Contact page
+*   `registrneed.html` — Registration / Login page
 
-git clone github.com/krolrudis555-sys/university-website-project
-Open the index.html file in any modern web browser.
+## How to Run
 
-The original project included PHP files for form handling. These files have been removed because GitHub Pages only supports static content. To test the contact form functionality, you would need a local server environment.
+1. Clone the repository: `git clone https://github.com/krolrudis555-sys/university-website-project.git`
+2. Open the `index.html` file in any modern web browser.
+
+## Note
+
+The original project included PHP files for form handling. These files have been removed because GitHub Pages only supports static content. To test the contact form functionality, you would need a local server environment (e.g., XAMPP).
+
+## Author
+
+Anastasia Shumakova (krolrudis555-sys) — 2021
