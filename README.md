@@ -38,4 +38,7 @@ A multi-page responsive website developed as a university assignment (Multimedia
 ├── registrneed.html   # Registration / Login page
 └── ... (other news pages)
 
-git clone https://github.com/krolrudis555-sys/university-website-project.git
+git clone github.com/krolrudis555-sys/university-website-project
+Open the index.html file in any modern web browser.
+
+The original project included PHP files for form handling. These files have been removed because GitHub Pages only supports static content. To test the contact form functionality, you would need a local server environment.
