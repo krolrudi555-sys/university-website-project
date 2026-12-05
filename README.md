@@ -38,7 +38,7 @@ A multi-page responsive website developed as a university assignment (Multimedia
 
 ## How to Run
 
-1. Clone the repository: git clone github.com/krolrudis555-sys/university-website-project
+1. Clone the repository: [github.com/krolrudis555-sys/university-website-project](https://github.com/krolrudi555-sys/university-website-project)
 2. Open the `index.html` file in any modern web browser.
 
 ## Note
