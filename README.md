@@ -46,7 +46,7 @@ A multi-page responsive website developed as a university assignment (Multimedia
 The original project included PHP files for form handling. These files have been removed because GitHub Pages only supports static content. To test the contact form functionality, you would need a local server environment (e.g., XAMPP).
 
 * [Full Project Report (PDF)](Project_Report.pdf)
-* 
+
 ## Author
 
 Anastasiia Shumakova (krolrudis555-sys) — 2021
