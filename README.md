@@ -49,4 +49,4 @@ The original project included PHP files for form handling. These files have been
 
 ## Author
 
-Anastasiia Shumakova (krolrudis555-sys) — 2021
+Anastasiia Shumakova (krolrudi555-sys) — 2021
